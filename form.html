@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>  
+    <title>Name Form</title>
+
+    <style>
+         body {
+              background-color: #000;
+              color: #fff;
+              font-family: Arial, sans-serif;
+              }
+        .container {
+              width: 300px;
+              margin: 100px auto;
+              padding: 20px;
+              border: 1px solid #fff;
+             }
+          label {
+              display: block;
+              margin-top: 15px;
+             }
+          input {
+              width: 100%;
+              padding: 6px;
+              background-color: #111;
+              color: #fff;
+              border: 1px solid #fff;
+             }
+          input[readonly] {
+              cursor: not-allowed;
+             }
+          button {
+              margin-top: 20px;
+              width: 100%;
+              padding: 8px;
+              background-color: #222;
+              color: #fff;
+              border: 1px solid #fff;
+             }
+
+           dialog {
+              background-color: #000000;
+              color: #fff;
+              padding: 20px;
+             }
+    </style>
+</head>
+
+<body>
+<div class="container">
+         <h3>Student Form</h3>
+
+         <label>First Name:</label>
+         <input type="text" value="Entered via prompt" readonly>
+
+        <label>Last Name:</label>
+        <input type="text" value="Entered via prompt" readonly>
+
+        <details>
+              <summary>Click to Enter Name</summary>
+              <dialog open>
+                         <label>First Name:</label>
+                         <input type="text"><br></br>
+
+                         <label>Last Name:</label>
+                         <input type="text"><br></br>
+
+                         <button>Submit</button>
+             </dialog>
+        </details>
+</div>
+
+</body>
+</html>

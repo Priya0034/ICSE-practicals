@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+      <title>Mouse Event in HTML</title>
+
+      <style>
+          body {
+              background-color: black;
+              color: white;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              flex-direction: column;
+              font-family: Arial;
+            }
+          button {
+              background-color: black;
+              color: white;
+              border: 2px solid white;
+              padding: 15px 25px:
+              font-size: 18px;
+              cursor: pointer;
+           }
+          p {
+              margin-top: 20px;
+          }
+     </style>
+</head>
+
+<body>
+        <button
+             onmouseover="message.innerText='Cursor is on the button'"
+             onmouseout="message.innerText='Cursor is outside the button'"
+             onclick="message.innerText='Button clicked successfully'">
+             Click Me
+         </button>
+
+         <p id="message">
+               Move your mouse over the button
+         </p>
+</body>
+</html>
